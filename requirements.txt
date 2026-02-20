@@ -6,6 +6,6 @@ azure-functions==1.19.0
 azure-storage-blob
 azurefunctions-extensions-bindings-blob
 openai
-semantic-kernel==1.0.5
+semantic-kernel==1.39.4
 azure-identity==1.16.1
 azure-search-documents
